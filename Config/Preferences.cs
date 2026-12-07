@@ -1,3 +1,4 @@
+using DooDesch.Localization;
 using MelonLoader;
 
 namespace Inkorporated.Config
@@ -20,10 +21,8 @@ namespace Inkorporated.Config
 
             _category = MelonPreferences.CreateCategory(CategoryId, "Inkorporated (Custom Tattoos)");
 
-            _loadExamplePack = _category.CreateEntry("LoadExamplePack", false, "Load example tattoo pack",
-                "OFF by default. When ON, Inkorporated drops a small bundled example pack into " +
-                "UserData/Inkorporated/Packs/Examples on startup (if not already there) so you get a few ready-made " +
-                "tattoos plus a working folder/manifest template to copy for your own pack. Requires a game restart.");
+            _loadExamplePack = _category.CreateEntry("LoadExamplePack", false, L10n.T("Load example tattoo pack"),
+                L10n.T("OFF by default. When ON, Inkorporated drops a small bundled example pack into UserData/Inkorporated/Packs/Examples on startup (if not already there) so you get a few ready-made tattoos plus a working folder/manifest template to copy for your own pack. Requires a game restart."));
         }
 
         internal static bool LoadExamplePack => _loadExamplePack?.Value ?? false;

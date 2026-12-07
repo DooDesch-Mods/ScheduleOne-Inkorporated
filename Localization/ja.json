@@ -1,0 +1,5 @@
+{
+  "Load example tattoo pack": "サンプルタトゥーパックを読み込む",
+  "OFF by default. When ON, Inkorporated drops a small bundled example pack into UserData/Inkorporated/Packs/Examples on startup (if not already there) so you get a few ready-made tattoos plus a working folder/manifest template to copy for your own pack. Requires a game restart.": "初期値はオフです。オンにすると、起動時に同梱のサンプルパックを UserData/Inkorporated/Packs/Examples に配置します（まだ無い場合のみ）。すぐ使えるタトゥーが数個と、自分のパック用のフォルダーとマニフェストのテンプレートが手に入ります。ゲームの再起動が必要です。",
+  "Free": "無料"
+}

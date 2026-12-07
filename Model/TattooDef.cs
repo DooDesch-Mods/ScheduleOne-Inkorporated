@@ -24,6 +24,10 @@ namespace Inkorporated.Model
         /// <summary>Display name shown on the shop button.</summary>
         public string DisplayName;
 
+        /// <summary>The mod that registered the tattoo through the API; its translations word <see cref="DisplayName"/>.
+        /// Null for pack tattoos, whose names are shown as written.</summary>
+        internal System.Reflection.Assembly Owner;
+
         public TattooPlacement Placement;
 
         /// <summary>Shop price; 0 shows "Free".</summary>

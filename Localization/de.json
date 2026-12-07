@@ -1,0 +1,5 @@
+{
+  "Load example tattoo pack": "Beispiel-Tattoo-Paket laden",
+  "OFF by default. When ON, Inkorporated drops a small bundled example pack into UserData/Inkorporated/Packs/Examples on startup (if not already there) so you get a few ready-made tattoos plus a working folder/manifest template to copy for your own pack. Requires a game restart.": "Standardmäßig OFF. Wenn ON, legt Inkorporated beim Start ein kleines mitgeliefertes Beispielpaket in UserData/Inkorporated/Packs/Examples ab (falls noch nicht vorhanden). So hast du ein paar fertige Tattoos und eine Ordner- und Manifest-Vorlage für dein eigenes Paket. Erfordert einen Neustart des Spiels.",
+  "Free": "Gratis"
+}
