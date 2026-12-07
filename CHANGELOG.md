@@ -3,6 +3,17 @@
 All notable changes to Inkorporated are documented here. This project adheres to
 [Semantic Versioning](https://semver.org/).
 
+## [1.2.0] - 2026-12-07
+
+### Added
+
+- Ready for game update 0.4.8 (also runs on 0.4.7).
+- Texts follow the game language: German, French, Spanish, Italian, Portuguese, Japanese and Chinese.
+
+### For mod authors
+
+- A tattoo registered through the API takes its display name from the translations of your own mod.
+
 ## [1.1.5] - 2026-11-02
 
 ### Changed
