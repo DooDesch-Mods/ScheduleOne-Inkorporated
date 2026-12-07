@@ -1,0 +1,5 @@
+{
+  "Load example tattoo pack": "加载示例纹身包",
+  "OFF by default. When ON, Inkorporated drops a small bundled example pack into UserData/Inkorporated/Packs/Examples on startup (if not already there) so you get a few ready-made tattoos plus a working folder/manifest template to copy for your own pack. Requires a game restart.": "默认关闭。开启后，Inkorporated 会在启动时把一个内置的小型示例包复制到 UserData/Inkorporated/Packs/Examples（如果该位置还没有）。这样你就有了几个现成的纹身，以及可供复制的文件夹和清单模板，用于制作自己的包。需要重启游戏。",
+  "Free": "免费"
+}
