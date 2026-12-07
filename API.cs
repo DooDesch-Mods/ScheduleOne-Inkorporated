@@ -46,11 +46,13 @@ namespace Inkorporated
         /// <param name="price">Shop price in in-game dollars, shown rounded to whole dollars, e.g. 250 shows "$250". 0 shows "Free". A negative value counts as 0.</param>
         /// <param name="source">A stable namespace for your mod, e.g. "MyMod". Used for de-duplication and the registered avatar object id. Null or blank means "API".</param>
         /// <returns>True if added. False if <paramref name="id"/> is blank or the same (source, id) is already registered.</returns>
+        [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)]
         public static bool RegisterTattoo(string id, string displayName, TattooPlacement placement, Texture2D texture, float price = 0f, string source = "API")
         {
             return TattooRegistry.Add(new TattooDef
             {
                 Id = id,
+                Owner = System.Reflection.Assembly.GetCallingAssembly(),
                 DisplayName = string.IsNullOrWhiteSpace(displayName) ? id : displayName,
                 Placement = placement,
                 Price = price < 0f ? 0f : price,
@@ -67,11 +69,13 @@ namespace Inkorporated
         /// <param name="price">Shop price in in-game dollars, shown rounded to whole dollars, e.g. 250 shows "$250". 0 shows "Free". A negative value counts as 0.</param>
         /// <param name="source">A stable namespace for your mod, e.g. "MyMod". Used for de-duplication and the registered avatar object id. Null or blank means "API".</param>
         /// <returns>True if added. False if <paramref name="id"/> is blank or the same (source, id) is already registered. The file is only read later, so a bad path still returns true.</returns>
+        [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)]
         public static bool RegisterTattooFromFile(string id, string displayName, TattooPlacement placement, string pngPath, float price = 0f, string source = "API")
         {
             return TattooRegistry.Add(new TattooDef
             {
                 Id = id,
+                Owner = System.Reflection.Assembly.GetCallingAssembly(),
                 DisplayName = string.IsNullOrWhiteSpace(displayName) ? id : displayName,
                 Placement = placement,
                 Price = price < 0f ? 0f : price,
@@ -96,7 +100,8 @@ namespace Inkorporated
         [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)]
         public static bool RegisterTattooFromResource(string id, string displayName, TattooPlacement placement, string resourceName, float price = 0f, string source = "API")
         {
-            return RegisterTattooFromResource(id, displayName, placement, System.Reflection.Assembly.GetCallingAssembly(), resourceName, price, source);
+            var owner = System.Reflection.Assembly.GetCallingAssembly();
+            return AddFromResource(owner, id, displayName, placement, owner, resourceName, price, source);
         }
 
         /// <summary>
@@ -111,11 +116,18 @@ namespace Inkorporated
         /// <param name="price">Shop price in in-game dollars, shown rounded to whole dollars, e.g. 250 shows "$250". 0 shows "Free". A negative value counts as 0.</param>
         /// <param name="source">A stable namespace for your mod, e.g. "MyMod". Used for de-duplication and the registered avatar object id. Null or blank means "API".</param>
         /// <returns>True if added. False if <paramref name="id"/> is blank or the same (source, id) is already registered. The resource is only read later, so a wrong name still returns true.</returns>
+        [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)]
         public static bool RegisterTattooFromResource(string id, string displayName, TattooPlacement placement, System.Reflection.Assembly assembly, string resourceName, float price = 0f, string source = "API")
+        {
+            return AddFromResource(System.Reflection.Assembly.GetCallingAssembly(), id, displayName, placement, assembly, resourceName, price, source);
+        }
+
+        private static bool AddFromResource(System.Reflection.Assembly owner, string id, string displayName, TattooPlacement placement, System.Reflection.Assembly assembly, string resourceName, float price, string source)
         {
             return TattooRegistry.Add(new TattooDef
             {
                 Id = id,
+                Owner = owner,
                 DisplayName = string.IsNullOrWhiteSpace(displayName) ? id : displayName,
                 Placement = placement,
                 Price = price < 0f ? 0f : price,
