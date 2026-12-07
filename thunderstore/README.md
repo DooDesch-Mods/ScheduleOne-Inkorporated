@@ -13,7 +13,7 @@
 ![S1API](https://img.shields.io/badge/S1API-required-orange)
 [![Discord](https://mods.doodesch.de/img/badge.svg)](https://mods.doodesch.de) [![Polyfill](https://polyfill.doomods.com/badge/inkorporated.svg)](https://polyfill.doomods.com/mod/inkorporated)
 
-[![MLVScan Inkorporated.dll](https://mlvscan.com/attestations/att_7FR59k51hnF68qlFdPPLxtY0/badge.svg)](https://mlvscan.com/attestations/att_7FR59k51hnF68qlFdPPLxtY0)
+[![MLVScan Inkorporated.dll](https://mlvscan.com/attestations/att_iltBv0LHNxDcAHQRx6rekzNP/badge.svg)](https://mlvscan.com/attestations/att_iltBv0LHNxDcAHQRx6rekzNP)
 
 ![Custom tattoos in the tattoo shop, worn by the player](https://raw.githubusercontent.com/DooDesch-Mods/ScheduleOne-Inkorporated/main/docs/img/header.jpg)
 
