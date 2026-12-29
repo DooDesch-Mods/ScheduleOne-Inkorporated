@@ -4,6 +4,8 @@
 
 **Download:** [Nexus Mods](https://www.nexusmods.com/schedule1/mods/2214) · [Thunderstore](https://thunderstore.io/c/schedule-i/p/DooDesch/Inkorporated/) · [GitHub Releases](https://github.com/DooDesch-Mods/ScheduleOne-Inkorporated/releases)
 
+> 🕕 **Updates on Thunderstore:** To avoid flooding Thunderstore with small releases, I upload there at most once a day, so it can be a bit behind. If you want the newest version right away, get it from [Nexus Mods](https://www.nexusmods.com/schedule1/mods/2214) or [GitHub](https://github.com/DooDesch-Mods/ScheduleOne-Inkorporated/releases/latest).
+
 > The tattoo framework for Schedule I. Inkorporated lets mods add their own PNG tattoos to the
 > in-game tattoo shop - drop a pack folder, or register via the API - and the game treats them
 > exactly like vanilla tattoos: they render on the avatar, persist in saves and sync in co-op.

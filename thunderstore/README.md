@@ -2,6 +2,8 @@
 
 > 🛟 **Need help or found a bug?** Get support at [support.doodesch.de/inkorporated](https://support.doodesch.de/inkorporated).
 
+> 🕕 **Updates on Thunderstore:** To avoid flooding Thunderstore with small releases, I upload there at most once a day, so it can be a bit behind. If you want the newest version right away, get it from [Nexus Mods](https://www.nexusmods.com/schedule1/mods/2214) or [GitHub](https://github.com/DooDesch-Mods/ScheduleOne-Inkorporated/releases/latest).
+
 > **The tattoo framework for Schedule I.** Mods add their own PNG tattoos to the in-game tattoo shop -
 > via a drop-in pack folder or an API - and the game treats them like vanilla: they render on the
 > avatar, persist in saves and sync in co-op. On its own this mod adds no tattoos; it's the dependency
